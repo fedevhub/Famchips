@@ -1,0 +1,241 @@
+/* Reset */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #000;
+    font-size: 18px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover,
+.nav-link:hover {
+    color: #8cc63f;
+}
+
+.navbar-nav.center-nav {
+    position: absolute;
+    left: 25%;
+    gap: 10px;
+}
+
+.navbar-toggler {
+    border-color: #000;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.navbar.scrolled {
+    background: #fff !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar.scrolled .nav-link,
+.navbar.scrolled .navbar-brand {
+    color: #000 !important;
+}
+
+.navbar.scrolled .nav-link:hover,
+.navbar.scrolled .navbar-brand:hover {
+    color: #A4CE3E !important;
+}
+
+.navbar.scrolled .navbar-toggler {
+    border-color: #000;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.navbar.scrolled .navbar-toggler-icon {
+    filter: invert(0);
+}
+
+.navbar .collapse.show {
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.navbar .collapse.show .nav-link {
+    color: #000 !important;
+    display: block;
+    text-align: left;
+}
+
+.navbar .collapse.show .nav-link:hover {
+    color: #A4CE3E !important;
+}
+
+.navbar .collapse.show .navbar-nav li button {
+    margin-top: 10px;
+    display: block;
+}
+
+/* Responsive Navbar */
+@media (max-width: 991.98px) {
+    .navbar-nav.center-nav {
+        margin: 0;
+        justify-content: flex-start;
+        position: static;
+    }
+
+    .navbar-nav li {
+        margin: 5px 0;
+    }
+}
+
+.judul {
+    text-align: center;
+    color: #A4CE3E;
+    font-size: 32px;
+    font-weight: 600;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.sub-judul{
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+    color: #333333B0;
+}
+
+@media (max-width: 480px) {
+    .judul{
+        font-size: 25px;
+    }
+
+    .text1, .text2{
+        text-align: center;
+    }
+}
+
+.text1{
+    margin-top: 40px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #333333;
+}
+
+.text2{
+    font-size: 16px;
+    font-weight: 400;
+    color: #333333;
+}
+
+.whatsapp {
+  color: #25D366;
+}
+
+.telegram {
+  color: #0088cc;
+}
+
+.discord {
+  color: #5865F2;
+}
+
+.other{
+    font-size: 32px;
+    color: #A4CE3E;
+    text-align: center;
+    font-weight: 600;
+}
+
+.card{
+  border-color: transparent;
+}
+
+.card-img-top{
+  border-radius: 12px;
+}
+
+.card-title{
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-text{
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.card-time{
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.button-order {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 2px solid #A4CE3E;
+  border-radius: 50px;
+  background-color: #fff;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #A4CE3E;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.card-body .button-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.button-order:hover {
+  background-color: #A4CE3E;
+  color: #fff;
+}
+
+.button-dll {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+/* Footer */
+footer {
+    border: 1px solid #D0D5DD;
+}
+
+.text-footer {
+    font-size: 14px;
+    font-weight: 400;
+    color: #111125;
+}
+
+.icon-footer {
+    color: #A4CE3E;
+}
+
+@media (max-width: 480px) {
+
+    .text-footer,
+    .icon-footer {
+        text-align: center;
+    }
+}
